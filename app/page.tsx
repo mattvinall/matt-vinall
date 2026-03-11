@@ -52,7 +52,7 @@ export default function Home() {
       {/* ── PROOF NUMBERS ── */}
       <div className="grid grid-cols-4 gap-2.5 mb-14">
         {[
-          { num: "$M+", label: "Pipeline generated for clients" },
+          { num: "$5M+", label: "Pipeline generated for clients" },
           { num: "45+", label: "Demos booked in 56 days for one client" },
           { num: "$100Ks", label: "Revenue closed for clients" },
           { num: "7yrs", label: "Software engineering background" },
@@ -136,7 +136,8 @@ export default function Home() {
             <div className="absolute top-0 left-0 right-0 h-0.5" style={{ background: "linear-gradient(90deg, #fb923c, #f97316, #ea580c)" }} />
             <div className="inline-block text-[10px] font-bold uppercase tracking-[0.06em] px-2 py-0.5 rounded-full mb-3" style={{ background: "rgba(249,115,22,0.1)", border: "1px solid rgba(249,115,22,0.2)", color: "var(--primary)", fontFamily: "var(--font-mono)" }}>Most Popular</div>
             <h3 className="text-[16px] font-extrabold tracking-tight mb-2" style={{ color: "var(--foreground)" }}>Done-For-You</h3>
-            <p className="text-[13px] leading-relaxed" style={{ color: "var(--muted)" }}>I build and run your entire outbound system — LinkedIn + cold email. You get meetings. You focus on closing. Guarantee: 5 booked meetings in 60 days or you don&apos;t pay.</p>
+            <p className="text-[13px] leading-relaxed mb-3" style={{ color: "var(--muted)" }}>I build and run your entire outbound system — LinkedIn + cold email. You get meetings. You focus on closing. Guarantee: 5 booked meetings in 60 days or you don&apos;t pay.</p>
+            <a href="https://pipeline.help/services" target="_blank" rel="noopener noreferrer" className="text-[12px] font-semibold transition-colors hover:opacity-80" style={{ color: "var(--primary)", textDecoration: "none" }}>Learn more →</a>
           </div>
           <div className="rounded-xl p-6 transition-colors" style={{ background: "var(--card)", border: "1px solid var(--border)" }}>
             <h3 className="text-[16px] font-extrabold tracking-tight mb-2" style={{ color: "var(--foreground)" }}>Done-With-You</h3>
@@ -172,7 +173,7 @@ export default function Home() {
       {/* ── PROOF SUMMARY ── */}
       <div className="grid grid-cols-4 gap-2.5 mb-12">
         {[
-          { num: "$M+", label: "Total pipeline generated" },
+          { num: "$5M+", label: "Total pipeline generated" },
           { num: "45+", label: "Demos booked in 56 days" },
           { num: "5.1%", label: "Reply rate vs ~1% industry avg" },
           { num: "3", label: "Fortune 500 enterprise demos" },
